@@ -169,4 +169,4 @@ ThreatNexus/
 
 ## License
 
-No open-source license has been added yet. Contact the repository owner before redistributing or reusing the code.
+ThreatNexus is released under the MIT License. See [LICENSE](LICENSE) for details.
