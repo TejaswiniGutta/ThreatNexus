@@ -1,0 +1,16 @@
+# Local machine configuration. Do not commit this file.
+local.properties
+.gradle/
+.kotlin/
+build/
+app/build/
+.idea/
+*.iml
+*.log
+compile-log.txt
+gradle-9.1.0-bin/
+*.apk
+*.jks
+*.keystore
+.env
+.env.*

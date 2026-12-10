@@ -1,0 +1,30 @@
+# ThreatNexus password-reset OTP configuration.
+#
+# Copy these lines into the project's local.properties file
+# (or merge them with the existing sdk.dir line), replace the placeholders,
+# then rebuild the app.
+#
+# SECURITY: otp.apiKey is compiled into the APK. Use only a PUBLIC client key
+# (for example a Supabase anon/publishable key). NEVER put a service-role key,
+# SMTP password, Twilio auth token, or any private provider secret in the app.
+#
+# Leave the values blank to keep the Forgot Password screen visible but
+# disabled with a clear "not configured" message.
+
+# ---------------------------------------------------------------------------
+# Option A: Supabase Auth directly (recommended if you already have Supabase)
+# ---------------------------------------------------------------------------
+# Set Authentication > Email Templates > Magic Link AND Confirm sign up to
+# include {{ .Token }} so the email contains a numeric code.
+# For production email, configure custom SMTP in Supabase Auth settings.
+otp.requestUrl=https://YOUR_PROJECT.supabase.co/auth/v1/otp
+otp.verifyUrl=https://YOUR_PROJECT.supabase.co/auth/v1/verify
+otp.apiKey=YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY
+
+# ---------------------------------------------------------------------------
+# Option B: Custom HTTPS OTP service
+# ---------------------------------------------------------------------------
+# Use this only if you deployed your own service following docs/OTP_RECOVERY.md.
+# otp.requestUrl=https://YOUR_SERVICE/otp-request
+# otp.verifyUrl=https://YOUR_SERVICE/otp-verify
+# otp.apiKey=YOUR_PUBLIC_CLIENT_KEY
